@@ -1,0 +1,25 @@
+.footer {
+  margin-top: auto;
+  background-color: #0f0f1d;
+  color: #bbb;
+  text-align: center;
+  padding: 20px 40px;
+  border-top: 1px solid #2a2a44;
+}
+
+.footer .social-links a {
+  color: #a0d9e8;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.footer .social-links a:hover {
+  color: #9f86e8;
+}
+
+.footer p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Projects Portfolio</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="global/styles/footer.css" />
+    <link rel="stylesheet" href="global/styles/scrollbar.css" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="nav-left">
+        <div class="logo">Mini Projects</div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="/project-page/index.html">Projects</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-content-wrapper">
+      <!-- Hero Section -->
+      <section class="intro-hero" data-aos="fade-down" data-aos-duration="1000">
+        <div class="hero-content">
+          <h1>Building small projects that teach big lessons</h1>
+          <p>Projects that make me curious and teach me new tricks.</p>
+          <button>
+            <a href="#featured-projects">Explore Projects</a>
+          </button>
+        </div>
+        <div id="tsparticles" class="hero-bg"></div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section
+        id="featured-projects"
+        class="featured-projects"
+        data-aos="fade-up"
+        data-aos-duration="1000"
+      >
+        <h2>Featured Projects</h2>
+        <div class="projects">
+          <div class="project" data-project-id="todo-list">
+            <div class="project-detail-box">
+              <div class="project-img">
+                <img
+                  src="images/projects-images/to-do-list.png"
+                  alt="To-Do List"
+                />
+              </div>
+              <div class="project-info">
+                <div class="project-title">To-Do List</div>
+                <div class="project-description">
+                  Organize daily tasks efficiently.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project" data-project-id="guess-the-number">
+            <div class="project-detail-box">
+              <div class="project-img">
+                <img
+                  src="images/projects-images/guess-the-number.png"
+                  alt="Guess the Number"
+                />
+              </div>
+              <div class="project-info">
+                <div class="project-title">Guess the Number</div>
+                <div class="project-description">
+                  Guess the computer's secret number.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project" data-project-id="music-player">
+            <div class="project-detail-box">
+              <div class="project-img">
+                <img
+                  src="images/projects-images/music-player.png"
+                  alt="Music Player"
+                />
+              </div>
+              <div class="project-info">
+                <div class="project-title">Music Player</div>
+                <div class="project-description">
+                  Play, pause, skip tracks with style.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project" data-project-id="matching-pairs-game">
+            <div class="project-detail-box">
+              <div class="project-img">
+                <img
+                  src="images/projects-images/matching-pairs.png"
+                  alt="Matching Pairs"
+                />
+              </div>
+              <div class="project-info">
+                <div class="project-title">Matching Pairs</div>
+                <div class="project-description">
+                  Test your memory and focus.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- View More Button -->
+        <div class="view-more-container">
+          <button class="view-more-btn">
+            <a href="../project-page/index.html">View More Projects</a>
+          </button>
+        </div>
+      </section>
+
+      <!-- Tech Stack & About -->
+      <div class="website-info" data-aos="fade-up">
+        <div class="tech-stack">
+          <h2>Tech Stack (Used)</h2>
+          <div class="tech-stack-images">
+            <div class="logo-box">
+              <img src="images/tech-stack-images/html.png" alt="HTML" />
+              <div>HTML</div>
+            </div>
+            <div class="logo-box">
+              <img src="images/tech-stack-images/css.png" alt="CSS" />
+              <div>CSS</div>
+            </div>
+            <div class="logo-box">
+              <img src="images/tech-stack-images/js.png" alt="JS" />
+              <div>JavaScript</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="about" class="about">
+          <h2>About</h2>
+          <p>
+            I love breaking down front-end problems into small, fun projects.
+            Each project starts with curiosity and ends with a new trick learned
+            in HTML, CSS, and JavaScript.
+          </p>
+          <a href="../about-page/index.html">Read more</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">© 2026 Mini Projects. All rights reserved.</footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script>
+      AOS.init({ once: true });
+
+      tsParticles.load("tsparticles", {
+        fpsLimit: 60,
+        background: { color: "transparent" },
+        particles: {
+          number: { value: 50, density: { enable: true, area: 800 } },
+          color: { value: "#9f86e8" },
+          shape: { type: "circle" },
+          opacity: { value: 0.5 },
+          size: { value: 3, random: true },
+          move: {
+            enable: true,
+            speed: 1,
+            direction: "none",
+            outModes: "bounce",
+          },
+          links: {
+            enable: true,
+            color: "#9f86e8",
+            distance: 120,
+            opacity: 0.3,
+            width: 1,
+          },
+        },
+        interactivity: {
+          events: {
+            onHover: { enable: true, mode: "repulse" },
+            onClick: { enable: true, mode: "push" },
+          },
+          modes: { repulse: { distance: 100 }, push: { quantity: 4 } },
+        },
+        detectRetina: true,
+      });
+    </script>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
