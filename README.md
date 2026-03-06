@@ -6,8 +6,8 @@
 
 ## Screenshot
   
-  <img src="images/screenshots/screenshot-1.png" width="400" height="200" />
-  <img src="images/screenshots/screenshot-2.png" width="400" height="200" />
+  <img src="images/screenshots/screenshot-1.png" width="400" />
+  <img src="images/screenshots/screenshot-2.png" width="400" />
 
 ## Live Demo
 
